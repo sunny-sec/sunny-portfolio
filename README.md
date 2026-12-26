@@ -2,7 +2,7 @@
 
 纯静态 React/Vite 作品集，面向从简历顶部链接进入的招聘方。线上地址：
 
-**https://sun-rise-dev.github.io/sunny-portfolio/**
+**https://sunny-sec.github.io/sunny-portfolio/**
 
 ## 定位
 
